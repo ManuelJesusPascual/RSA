@@ -1,0 +1,10 @@
+# Build output
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+
+# Generated at runtime by the program
+Confidencialidad e Identidad/src/ficheroCifrado.txt
